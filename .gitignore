@@ -19,6 +19,8 @@
 *.dylib
 *.exp
 
+ARCHITECTURE.md
+
 # Debug files
 *.pdb
 *.ilk
